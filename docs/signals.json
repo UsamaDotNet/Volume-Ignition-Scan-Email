@@ -1,6 +1,75 @@
 {
- "updated": 1795489158932,
+ "updated": 1796224015556,
  "signals": [
+  {
+   "ts": 1796222700000,
+   "found": 1796224015556,
+   "venue": "Gate.io USDT perps",
+   "symbol": "CRWV_USDT",
+   "base": "CRWV",
+   "tf": "15m",
+   "mode": "flexible",
+   "ratios": [
+    1.55,
+    3.13,
+    3.64,
+    67.78,
+    37.8
+   ],
+   "rCum": 113.9,
+   "rLast": 37.8,
+   "pMove": 6.55,
+   "winUsd": 567685,
+   "lastUsd": 192857,
+   "close": 52.87,
+   "tv": "GATEIO:CRWVUSDT.P"
+  },
+  {
+   "ts": 1796222700000,
+   "found": 1796224015556,
+   "venue": "Gate.io USDT perps",
+   "symbol": "AGT_USDT",
+   "base": "AGT",
+   "tf": "15m",
+   "mode": "flexible",
+   "ratios": [
+    0.6,
+    0.53,
+    15.24,
+    16.43,
+    13.28
+   ],
+   "rCum": 46.1,
+   "rLast": 13.3,
+   "pMove": 26.63,
+   "winUsd": 676331,
+   "lastUsd": 202897,
+   "close": 0.020939,
+   "tv": "GATEIO:AGTUSDT.P"
+  },
+  {
+   "ts": 1796222700000,
+   "found": 1796224015556,
+   "venue": "Gate.io USDT perps",
+   "symbol": "CBRS_USDT",
+   "base": "CBRS",
+   "tf": "15m",
+   "mode": "flexible",
+   "ratios": [
+    2.83,
+    4.38,
+    3.92,
+    23.55,
+    10.69
+   ],
+   "rCum": 45.4,
+   "rLast": 10.7,
+   "pMove": 4.69,
+   "winUsd": 906969,
+   "lastUsd": 220316,
+   "close": 120.6,
+   "tv": "GATEIO:CBRSUSDT.P"
+  },
   {
    "ts": 1795487400000,
    "found": 1795489158932,
