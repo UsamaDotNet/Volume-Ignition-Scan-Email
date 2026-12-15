@@ -1,6 +1,29 @@
 {
- "updated": 1796224015556,
+ "updated": 1797302950339,
  "signals": [
+  {
+   "ts": 1797301800000,
+   "found": 1797302950339,
+   "venue": "Gate.io USDT perps",
+   "symbol": "MANTRA_USDT",
+   "base": "MANTRA",
+   "tf": "15m",
+   "mode": "flexible",
+   "ratios": [
+    8.06,
+    8.68,
+    15.41,
+    11.69,
+    23.22
+   ],
+   "rCum": 67.1,
+   "rLast": 23.2,
+   "pMove": 7.32,
+   "winUsd": 567781,
+   "lastUsd": 199594,
+   "close": 0.001628,
+   "tv": "GATEIO:MANTRAUSDT.P"
+  },
   {
    "ts": 1796222700000,
    "found": 1796224015556,
