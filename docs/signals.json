@@ -1,6 +1,29 @@
 {
- "updated": 1797302950339,
+ "updated": 1797450360909,
  "signals": [
+  {
+   "ts": 1797449400000,
+   "found": 1797450360909,
+   "venue": "Gate.io USDT perps",
+   "symbol": "BASED_USDT",
+   "base": "BASED",
+   "tf": "15m",
+   "mode": "flexible",
+   "ratios": [
+    0.97,
+    5.19,
+    6.78,
+    18.24,
+    18.99
+   ],
+   "rCum": 50.2,
+   "rLast": 19,
+   "pMove": 17.48,
+   "winUsd": 8687374,
+   "lastUsd": 3369592,
+   "close": 0.06203,
+   "tv": "GATEIO:BASEDUSDT.P"
+  },
   {
    "ts": 1797301800000,
    "found": 1797302950339,
