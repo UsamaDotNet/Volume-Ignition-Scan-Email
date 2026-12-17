@@ -1,6 +1,29 @@
 {
- "updated": 1797450360909,
+ "updated": 1797469597628,
  "signals": [
+  {
+   "ts": 1797468300000,
+   "found": 1797469597628,
+   "venue": "Gate.io USDT perps",
+   "symbol": "POWER_USDT",
+   "base": "POWER",
+   "tf": "15m",
+   "mode": "flexible",
+   "ratios": [
+    1.54,
+    5.59,
+    2.79,
+    56.27,
+    41.3
+   ],
+   "rCum": 107.5,
+   "rLast": 41.3,
+   "pMove": 10.66,
+   "winUsd": 1145207,
+   "lastUsd": 446044,
+   "close": 0.13279,
+   "tv": "GATEIO:POWERUSDT.P"
+  },
   {
    "ts": 1797449400000,
    "found": 1797450360909,
