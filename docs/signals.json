@@ -1,6 +1,29 @@
 {
- "updated": 1797469597628,
+ "updated": 1798681975370,
  "signals": [
+  {
+   "ts": 1798680600000,
+   "found": 1798681975370,
+   "venue": "Gate.io USDT perps",
+   "symbol": "PROVE_USDT",
+   "base": "PROVE",
+   "tf": "15m",
+   "mode": "flexible",
+   "ratios": [
+    616.61,
+    505.88,
+    711.88,
+    922.74,
+    863.12
+   ],
+   "rCum": 3620.2,
+   "rLast": 863.1,
+   "pMove": 37.94,
+   "winUsd": 897408,
+   "lastUsd": 229423,
+   "close": 0.1378,
+   "tv": "GATEIO:PROVEUSDT.P"
+  },
   {
    "ts": 1797468300000,
    "found": 1797469597628,
